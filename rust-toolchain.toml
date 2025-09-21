@@ -1,1 +1,3 @@
-toolchains/stable/rust-toolchain.toml
+[toolchain]
+channel = "stable"
+components = ["rustfmt", "clippy"]
